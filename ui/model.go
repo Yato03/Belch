@@ -407,9 +407,9 @@ func (m *Model) syncTable() {
 	for i, r := range m.filtered {
 		var statusStr string
 		if r.Error != "" {
-			statusStr = statusStyle(0, r.Error).Render("ERR")
+			statusStr = "ERR"
 		} else {
-			statusStr = statusStyle(r.StatusCode, "").Render(fmt.Sprintf("%d", r.StatusCode))
+			statusStr = fmt.Sprintf("%d", r.StatusCode)
 		}
 		rows[i] = table.Row{
 			fmt.Sprintf("%d", r.N),
