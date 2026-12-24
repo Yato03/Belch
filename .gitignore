@@ -1,0 +1,21 @@
+# Build output
+/belch
+/belch.exe
+
+# Export results
+belch-results-*.csv
+belch-results-*.json
+belch-results-*.txt
+
+# Test artifacts
+*.req
+*.txt
+
+# Go
+vendor/
+
+# OS
+.DS_Store
+Thumbs.db
+
+.claude
